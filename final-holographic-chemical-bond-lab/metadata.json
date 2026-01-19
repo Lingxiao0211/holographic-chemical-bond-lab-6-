@@ -1,0 +1,7 @@
+{
+  "name": "final Holographic Chemical Bond Lab",
+  "description": "A high-fidelity 3D visualization of atomic bonding using React Three Fiber and GLSL shaders. Simulates the synthesis of Water (H2O) from isolated atoms with JARVIS-style aesthetics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
